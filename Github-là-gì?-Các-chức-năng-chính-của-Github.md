@@ -50,8 +50,28 @@ Github trở thành một yếu tố có sức ảnh hưởng lớn trong cộng
 > 3. Nhấn vào nút New pull request bên cạnh menu branch
 > 4. Thêm tiêu đề và mô tả vào pull request của bạn
 > 5. Nhấn nút Create pull request
+
 ### 4. Wiki
+
 > Bạn có thể lưu trữ tài liệu cho kho lưu trữ của mình trong wiki để những người khác có thể sử dụng và đóng góp cho dự án của bạn.
+
 > Wiki có sẵn trong các kho công khai với GitHub Miễn phí và GitHub Miễn phí cho các tổ chức, và trong các kho công khai và riêng tư với GitHub Pro, GitHub Team, GitHub Enterprise Cloud và GitHub Enterprise Server. Để biết thêm thông tin, hãy xem "Sản phẩm của GitHub."
+
 ### 5. Project
+
 > Các bảng dự án trên GitHub giúp bạn sắp xếp và sắp xếp thứ tự ưu tiên cho công việc của mình. Bạn có thể tạo bảng dự án cho công việc cụ thể, lộ trình toàn diện hoặc thậm chí phát hành danh sách kiểm tra. Với bảng dự án, bạn có thể linh hoạt tạo quy trình làm việc tùy chỉnh phù hợp với nhu cầu của mình.
+
+> Bảng project được tạo thành từ các vấn đề, yêu cầu kéo và ghi chú được phân loại thành thẻ trong các cột bạn chọn. Bạn có thể kéo và thả hoặc sử dụng phím tắt để sắp xếp lại thứ tự các thẻ trong một cột, di chuyển thẻ từ cột này sang cột khác và thay đổi thứ tự của các cột.
+
+> Bạn có thể tạo ghi chú trong các cột để làm lời nhắc nhiệm vụ, tham chiếu đến các vấn đề và lấy yêu cầu từ bất kỳ kho lưu trữ nào trên GitHub hoặc để thêm thông tin liên quan đến bảng dự án. Bạn có thể tạo thẻ tham chiếu cho bảng dự án khác bằng cách thêm liên kết vào ghi chú. Nếu ghi chú không đủ cho nhu cầu của bạn, bạn có thể chuyển nó thành một vấn đề. Để biết thêm thông tin về cách chuyển đổi ghi chú của ban dự án thành các vấn đề, hãy xem "Thêm ghi chú vào bảng dự án".
+
+### 6. Mã Markdown
+
+> Markdown là ngôn ngữ đánh dấu văn bản được tạo ra bởi John Gruber, sử dụng cú pháp khá đơn giản và dễ hiểu, dễ nhớ. Nếu nắm vững các cú pháp của Markdown bạn có thể trình bày bài viết của mình một cách mạch lạc, ấn tượng mà không mất nhiều thời gian. Bài viết dưới đây sẽ hướng dẫn để bạn có thể hiểu và sử dụng được ngay những cú pháp đó.
+
+> Thanh công cũ Markdown trên github
+
+![image](https://user-images.githubusercontent.com/82008946/122685854-38549180-d238-11eb-820f-39e9914b6fc2.png)
+
+Done.
+
