@@ -21,18 +21,33 @@ Github trở thành một yếu tố có sức ảnh hưởng lớn trong cộng
 
 > Repository ở local là kho lưu trữ để chia sẻ giữa nhiều người và bố trí trên server chuyên dụng. Repository ở server là kho lưu trữ trên máy tính cá nhân, dành cho một người dùng.
 
+> Để tạo một repository trên GitHub bạn làm như sau:
+
+> * Đăng ký một tài khoản GitHub bằng cách click vào “Sign up for GitHub”.
+> * Sau khi đăng ký và kích hoạt thành công. Bạn bắt đầu tạo mới một project với “Start a new project”.
+
+![](https://wiki.matbao.net/wp-content/uploads/2019/09/github-la-gi-cach-su-dung-github-1.png)
+
+> * Nhập tên Repositoty và nhấn nút “Create Repository”.
+
+> * Theo mặc định thì repository để là public. Tức là ai cũng có thể xem được repo này. Muốn quản lý nội bộ thì chọn Private.
+
+> * Bạn có thêm một README file để giới thiệu repo kèm với một file .gitignore. Github đã có sẵn template .gitignore cho bạn, cứ chọn một template phù hợp với mã nguồn dự án là được.
+
+> * Khi đã có repository, bạn có thể clone, pull, push… source code của mình.
+
 ### 2. Issues
 
-Chức năng này sẽ cung cấp một giao diện giống như một tấm bảng dùng để quản lý và theo dõi tiến độ dự án trong Agile (Scrum/Kanban). Nếu đã từng sử dụng Zenhub hoặc Trello, bạn sẽ thấy Projects rất dễ dàng để bắt đầu và mỗi issue sẽ có thêm mục Project nhằm thể hiện đang ở cột nào của Project nào, như hình ở dưới là ticket đang ở cột "In Progress" trong project Big Query (Đáng buồn là chúng ta không thẻ edit trạng thái Project của issue trong này).
+> Chức năng này sẽ cung cấp một giao diện giống như một tấm bảng dùng để quản lý và theo dõi tiến độ dự án trong Agile (Scrum/Kanban). Nếu đã từng sử dụng Zenhub hoặc Trello, bạn sẽ thấy Projects rất dễ dàng để bắt đầu và mỗi issue sẽ có thêm mục Project nhằm thể hiện đang ở cột nào của Project nào, như hình ở dưới là ticket đang ở cột "In Progress" trong project Big Query (Đáng buồn là chúng ta không thẻ edit trạng thái Project của issue trong này).
 
 ### 3. Pull Request
-Pull request có nghĩa là bạn thông báo với những người khác rằng bạn đã đẩy những thay đổi của Branch lên Repository tổng (master respository). Các cộng tác viên của repository này ẽ có chấp nhật hoặc từ chối pull request này. Khi nó được mở ra, bạn có thể thảo luận và xem lại công việc với những người cùng làm khác.
+> Pull request có nghĩa là bạn thông báo với những người khác rằng bạn đã đẩy những thay đổi của Branch lên Repository tổng (master respository). Các cộng tác viên của repository này ẽ có chấp nhật hoặc từ chối pull request này. Khi nó được mở ra, bạn có thể thảo luận và xem lại công việc với những người cùng làm khác.
 
-Các bước để tạo một pull request trong GitHub là:
+> Các bước để tạo một pull request trong GitHub là:
 
-1. Chuyển tới repository và tìm menu branch
-2. Trong branch menu, chọn branch chứa thay đổi của bạn
-3. Nhấn vào nút New pull request bên cạnh menu branch
-4. Thêm tiêu đề và mô tả vào pull request của bạn
-5. Nhấn nút Create pull request
+> 1. Chuyển tới repository và tìm menu branch
+> 2. Trong branch menu, chọn branch chứa thay đổi của bạn
+> 3. Nhấn vào nút New pull request bên cạnh menu branch
+> 4. Thêm tiêu đề và mô tả vào pull request của bạn
+> 5. Nhấn nút Create pull request
 ### 4. Wiki
