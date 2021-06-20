@@ -51,3 +51,7 @@ Github trở thành một yếu tố có sức ảnh hưởng lớn trong cộng
 > 4. Thêm tiêu đề và mô tả vào pull request của bạn
 > 5. Nhấn nút Create pull request
 ### 4. Wiki
+> Bạn có thể lưu trữ tài liệu cho kho lưu trữ của mình trong wiki để những người khác có thể sử dụng và đóng góp cho dự án của bạn.
+> Wiki có sẵn trong các kho công khai với GitHub Miễn phí và GitHub Miễn phí cho các tổ chức, và trong các kho công khai và riêng tư với GitHub Pro, GitHub Team, GitHub Enterprise Cloud và GitHub Enterprise Server. Để biết thêm thông tin, hãy xem "Sản phẩm của GitHub."
+### 5. Project
+> Các bảng dự án trên GitHub giúp bạn sắp xếp và sắp xếp thứ tự ưu tiên cho công việc của mình. Bạn có thể tạo bảng dự án cho công việc cụ thể, lộ trình toàn diện hoặc thậm chí phát hành danh sách kiểm tra. Với bảng dự án, bạn có thể linh hoạt tạo quy trình làm việc tùy chỉnh phù hợp với nhu cầu của mình.
