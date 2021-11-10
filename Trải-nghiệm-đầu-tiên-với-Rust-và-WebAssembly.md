@@ -56,3 +56,5 @@ python3 -m http.server
 * kiểm tra
 Nhập vào trình duyệt: localhost: 8000
 ![image](https://user-images.githubusercontent.com/82008946/141079707-4269d787-014b-46d4-abfe-5d0402b7d890.png)
+
+## DONE !!
